@@ -1,0 +1,111 @@
+.catalogo{
+  padding:60px 8%;
+  background:#f7fdf9;
+  min-height:80vh;
+}
+
+/* Header */
+.header{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.header h1{
+  font-size:38px;
+  color:#2f5d50;
+  margin-bottom:10px;
+}
+
+.header p{
+  color:#6b8f82;
+  font-size:18px;
+}
+
+/* GRID PRODUCTOS */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:35px;
+}
+
+/* CARD */
+.card{
+  background:white;
+  border-radius:18px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  transition:0.35s;
+  display:flex;
+  flex-direction:column;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 18px 35px rgba(0,0,0,0.15);
+}
+
+/* IMAGEN */
+.img-container{
+  height:220px;
+  overflow:hidden;
+}
+
+.img-container img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:0.4s;
+}
+
+.card:hover img{
+  transform:scale(1.08);
+}
+
+/* INFO */
+.info{
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  flex:1;
+}
+
+.categoria{
+  background:#e8f5e9;
+  color:#2e7d32;
+  padding:4px 10px;
+  border-radius:20px;
+  font-size:12px;
+  width:max-content;
+  font-weight:600;
+}
+
+.info h3{
+  margin:0;
+  color:#2f5d50;
+  font-size:20px;
+}
+
+.precio{
+  font-size:22px;
+  font-weight:bold;
+  color:#1b5e20;
+  margin-top:auto;
+}
+
+/* BOTON */
+button{
+  margin-top:10px;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:#4caf50;
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#2e7d32;
+}

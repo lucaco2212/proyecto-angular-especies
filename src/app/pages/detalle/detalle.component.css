@@ -1,0 +1,40 @@
+.detalle{
+  display:flex;
+  gap:40px;
+  padding:40px;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+.detalle img{
+  width:350px;
+  border-radius:15px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.info{
+  max-width:400px;
+}
+
+.precio{
+  display:block;
+  font-size:28px;
+  color:#2e7d32;
+  margin:20px 0;
+  font-weight:bold;
+}
+
+.btn{
+  background:#2e7d32;
+  color:white;
+  padding:10px 20px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  margin-right:15px;
+}
+
+.volver{
+  text-decoration:none;
+  color:#555;
+}

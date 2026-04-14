@@ -1,0 +1,67 @@
+/* ===== NAVBAR GLOBAL ===== */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 60px;
+  background:linear-gradient(135deg,#1b5e20,#2e7d32,#43a047);
+  box-shadow:0 4px 12px rgba(0,0,0,0.25);
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+/* LOGO */
+.logo{
+  font-size:26px;
+  font-weight:700;
+  color:white;
+  letter-spacing:1px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.logo:hover{
+  transform:scale(1.05);
+}
+
+/* MENU */
+nav{
+  display:flex;
+  gap:30px;
+}
+
+nav a{
+  text-decoration:none;
+  color:white;
+  font-size:18px;
+  font-weight:500;
+  position:relative;
+  padding-bottom:5px;
+  transition:.3s;
+}
+
+/* línea animada debajo */
+nav a::after{
+  content:"";
+  position:absolute;
+  width:0%;
+  height:2px;
+  background:white;
+  left:0;
+  bottom:0;
+  transition:.3s;
+}
+
+nav a:hover::after{
+  width:100%;
+}
+
+/* enlace activo */
+.active{
+  font-weight:700;
+}
+
+.active::after{
+  width:100% !important;
+}

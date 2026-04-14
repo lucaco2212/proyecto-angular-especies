@@ -1,0 +1,32 @@
+<div class="hero">
+
+  <a [routerLink]="['/especie', especieActual.nombre]">
+
+    <img [src]="especieActual.imagen" class="hero-img">
+
+    <div class="overlay">
+      <h1>{{ especieActual.nombre }}</h1>
+      <p>{{ especieActual.descripcion }}</p>
+      <span class="btn-ver">Ver detalles →</span>
+    </div>
+
+  </a>
+
+</div>
+
+<h2 class="titulo-seccion">Especies Destacadas de Chile</h2>
+
+<!-- 🔘 BOTONES DE ORDEN -->
+<div class="botones-orden">
+  <button (click)="ordenarPorNombre()">Ordenar A-Z</button>
+  <button (click)="ordenarPorCategoria()">Por Categoría</button>
+  <button (click)="resetOrden()">Restablecer</button>
+</div>
+
+<div class="grid-especies">
+  <a *ngFor="let e of especies" [routerLink]="['/especie', e.nombre]" class="card">
+    <img [src]="e.imagen">
+    <h3>{{ e.nombre }}</h3>
+    <p>{{ e.categoria }}</p>
+  </a>
+</div>

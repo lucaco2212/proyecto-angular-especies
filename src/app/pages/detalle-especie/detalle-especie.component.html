@@ -1,0 +1,22 @@
+<div class="detalle-container" *ngIf="especie">
+
+  <div class="hero">
+    <img [src]="especie.imagen" alt="{{ especie.nombre }}">
+    <div class="overlay">
+      <h1>{{ especie.nombre }}</h1>
+      <span class="badge">{{ especie.categoria }}</span>
+    </div>
+  </div>
+
+  <div class="info-card">
+    <h2>Descripción</h2>
+    <p>{{ especie.descripcion }}</p>
+
+    <div class="acciones">
+      <a routerLink="/especies">
+        <button class="volver">← Volver al listado</button>
+      </a>
+    </div>
+  </div>
+
+</div>

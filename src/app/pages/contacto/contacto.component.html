@@ -1,0 +1,46 @@
+<h2>Contacto</h2>
+
+<p class="descripcion">
+  Este es un formulario de contacto para obtener más información. 
+  Completa tus datos y te responderemos a la brevedad.
+</p>
+
+<form [formGroup]="formulario" (ngSubmit)="enviar()" class="formulario">
+
+  <!-- Nombre -->
+  <input type="text" placeholder="Nombre" formControlName="nombre">
+  <small *ngIf="formulario.get('nombre')?.touched && formulario.get('nombre')?.invalid">
+    El nombre es obligatorio
+  </small>
+
+  <!-- Email -->
+  <input type="email" placeholder="Email" formControlName="email">
+  <small *ngIf="formulario.get('email')?.touched && formulario.get('email')?.invalid">
+    Email inválido
+  </small>
+
+  <!-- RUT -->
+  <input type="text" placeholder="RUT" formControlName="rut">
+  <small *ngIf="formulario.get('rut')?.touched && formulario.get('rut')?.invalid">
+    El RUT es obligatorio
+  </small>
+
+  <!-- Edad -->
+  <input type="number" placeholder="Edad" formControlName="edad">
+  <small *ngIf="formulario.get('edad')?.touched && formulario.get('edad')?.invalid">
+    La edad es obligatoria
+  </small>
+
+  <!-- Mensaje -->
+  <textarea placeholder="Mensaje" formControlName="mensaje"></textarea>
+  <small *ngIf="formulario.get('mensaje')?.touched && formulario.get('mensaje')?.invalid">
+    El mensaje es obligatorio
+  </small>
+
+  <button type="submit">Enviar</button>
+
+  <p *ngIf="enviado" class="ok">
+    Mensaje enviado correctamente 
+  </p>
+
+</form>

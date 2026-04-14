@@ -1,0 +1,105 @@
+.detalle-container{
+  max-width:1100px;
+  margin:auto;
+  padding:30px 20px;
+}
+
+/* HERO IMAGE */
+.hero{
+  position:relative;
+  height:420px;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.hero img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  filter:brightness(70%);
+  transition:transform .5s;
+}
+
+.hero:hover img{
+  transform:scale(1.05);
+}
+
+/* OVERLAY TEXTO */
+.overlay{
+  position:absolute;
+  bottom:0;
+  left:0;
+  width:100%;
+  padding:30px;
+  background:linear-gradient(to top, rgba(0,0,0,.8), transparent);
+  color:white;
+}
+
+.overlay h1{
+  font-size:48px;
+  margin-bottom:10px;
+}
+
+.badge{
+  background:#4caf50;
+  padding:6px 14px;
+  border-radius:20px;
+  font-size:14px;
+  font-weight:bold;
+}
+
+/* TARJETA INFO */
+.info-card{
+  background:white;
+  margin-top:-60px;
+  padding:35px;
+  border-radius:20px;
+  box-shadow:0 15px 40px rgba(0,0,0,0.15);
+  position:relative;
+  z-index:2;
+}
+
+.info-card h2{
+  color:#1b5e20;
+  margin-bottom:15px;
+  font-size:28px;
+}
+
+.info-card p{
+  font-size:18px;
+  line-height:1.7;
+  color:#444;
+}
+
+/* BOTON VOLVER */
+.acciones{
+  margin-top:30px;
+}
+
+.volver{
+  background:#1b5e20;
+  padding:12px 22px;
+  font-size:16px;
+}
+
+.volver:hover{
+  background:#2e7d32;
+  transform:translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .hero{
+    height:300px;
+  }
+
+  .overlay h1{
+    font-size:30px;
+  }
+
+  .info-card{
+    margin-top:-40px;
+    padding:25px;
+  }
+}
